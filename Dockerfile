@@ -1,0 +1,6 @@
+FROM alpine:3.21
+ARG APP_VERSION=dev
+ARG BUILD_TIME=unknown
+ENV APP_VERSION=${APP_VERSION}
+ENV BUILD_TIME=${BUILD_TIME}
+CMD ["sh","-c","echo \"APP: $APP_VERSION | BUILD: $BUILD_TIME | ARCH: $(uname -m)\" "]
